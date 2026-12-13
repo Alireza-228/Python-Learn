@@ -13,12 +13,13 @@ This section covers the fundamental concepts of Python programming.
 - Basic Input and Output
 - Basic Programming Concepts
 
-## Structure
+## Study Materials
 
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
+- [Lesson notes](notes/README.md)
+- [Lesson 01 — Introduction to Python](notes/01-Introduction-to-Python.md)
+- [Examples](examples/)
+- [Exercises](exercises/)
 
 ## Learning Goal
 
-Build a strong foundation in Python programming before moving on to more advanced topics.
+Build a strong foundation in Python programming before moving on to more advanced topics. Read the lessons in order, run every example, and attempt the exercises independently.
