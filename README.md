@@ -64,11 +64,11 @@ Each learning section is intended to contain:
 - **exercises/** — practice questions
 - **projects/** — larger practical work, where relevant
 
-Not every folder is populated yet. Materials will be added progressively as the learning journey advances.
+Each roadmap section now has a starting guide and learning materials. Notes, runnable examples, exercises, and larger projects will continue to expand as each topic is studied and practiced.
 
 ## 📈 Learning Progress
 
-This repository is continuously updated as I study new concepts, solve exercises, and build projects. Completed lessons and projects will be documented here over time.
+This repository is actively developed as a learning archive and programming portfolio. The roadmap from setup through mining applications and resources is now populated with initial guides and practice materials. Individual lessons, tests, datasets, and portfolio projects will be refined as they are studied and completed.
 
 ---
 
