@@ -1,37 +1,18 @@
-# Python Applications in Mining Engineering
+# Python in Mining Engineering
 
-This section explores practical applications of Python in mining engineering.
+A collection of small, transparent programming tools for mining-engineering learning. Start after core Python, data structures, functions, and file handling are comfortable.
 
-## Topics
+## Application areas
+- Sample and drillhole data validation
+- Descriptive statistics and exploratory plots
+- Coordinate and unit conversions
+- Survey and production data summaries
+- Basic resource-data preparation concepts
+- Reproducible reporting and automation
 
-- Introduction to Python in Mining Engineering
-- Mining Data Analysis
-- Geological Data Processing
-- Exploration Data Analysis
-- Mineral Resource Estimation Concepts
-- Statistical Analysis of Mining Data
-- Mine Production Data Analysis
-- Mining Calculations and Engineering Tools
-- Data Visualization for Mining Projects
-- Automation of Engineering Tasks
-- Introduction to GIS Data Processing
+## Materials
+- [Notes](notes/README.md)
+- [Example](examples/01-sample-summary.py)
+- [Exercises](exercises/01-mining-exercises.md)
 
-## Main Libraries and Tools
-
-- NumPy
-- Pandas
-- Matplotlib
-- SciPy
-- GeoPandas
-- Jupyter Notebook
-
-## Structure
-
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
-- `projects/` - Mining-related Python projects
-
-## Learning Goal
-
-Learn how to apply Python programming, data analysis, and scientific computing techniques to practical mining engineering problems.
+These are educational examples, not certified engineering workflows. Real projects require verified data, professional review, documented assumptions, and applicable standards.
