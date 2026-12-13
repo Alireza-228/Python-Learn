@@ -1,28 +1,19 @@
-# Python Functions
+# Functions
 
-This section covers functions in Python and how to write reusable and organized code.
+Design reusable, testable units of code with clear inputs and outputs.
 
 ## Topics
+1. Defining and calling functions
+2. Parameters, arguments, and return values
+3. Default and keyword arguments
+4. Scope and local variables
+5. Docstrings and type hints
+6. Lambda functions and functional tools
 
-- Introduction to Functions
-- Defining and Calling Functions
-- Function Parameters and Arguments
-- Return Statement
-- Default Arguments
-- Keyword Arguments
-- Positional Arguments
-- Variable-Length Arguments (*args and **kwargs)
-- Scope of Variables
-- Lambda Functions
-- Recursive Functions
-- Docstrings
+## Study Materials
+- [Lesson notes](notes/README.md)
+- [Runnable example](examples/01-functions.py)
+- [Exercises](exercises/01-exercises.md)
 
-## Structure
-
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
-
-## Learning Goal
-
-Learn how to create, use, and organize reusable functions to write clean, efficient, and maintainable Python programs.
+## Recommended Workflow
+Read the notes in order, type and run the example, modify the inputs, then solve the exercises without copying a solution. Mining-related values are fictional practice data, not operational standards.
