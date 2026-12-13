@@ -1,30 +1,17 @@
-# Object-Oriented Programming (OOP)
+# Object-Oriented Programming
 
-This section introduces object-oriented programming in Python.
+Model related data and behavior with classes and objects.
 
 ## Topics
+- Classes, instances, attributes, and methods
+- Constructors and instance state
+- Encapsulation and properties
+- Inheritance and composition
+- Dataclasses and special methods
 
-- Introduction to OOP
-- Classes and Objects
-- Attributes and Methods
-- The __init__ Method
-- Instance and Class Variables
-- Instance, Class, and Static Methods
-- Encapsulation
-- Inheritance
-- Polymorphism
-- Abstraction
-- Method Overriding
-- Special Methods (Dunder Methods)
-- Composition
-- Properties and Getters/Setters
+## Study Materials
+- [Lesson notes](notes/README.md)
+- [Runnable example](examples/01-classes.py)
+- [Exercises](exercises/01-exercises.md)
 
-## Structure
-
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
-
-## Learning Goal
-
-Learn how to design and build organized, reusable, and maintainable programs using object-oriented programming.
+Start with simple classes, then compare inheritance with composition. Use validation that matches the real domain; the examples here use fictional practice data.
