@@ -1,28 +1,17 @@
-# Python Modules and Packages
+# Modules and Packages
 
-This section covers Python modules, packages, and code organization.
+Organize Python programs into reusable files and packages.
 
 ## Topics
+- Importing modules and standard-library tools
+- Creating your own modules
+- Packages and `__init__.py`
+- Import paths and the main guard
+- Virtual environments and pip
 
-- Introduction to Modules
-- Importing Modules
-- Built-in Modules
-- Creating Custom Modules
-- The import Statement
-- from ... import
-- Aliases (as)
-- Introduction to Packages
-- Creating Python Packages
-- Installing Packages with pip
-- Using the Python Standard Library
-- Virtual Environments
+## Materials
+- [Lesson notes](notes/README.md)
+- [Runnable example](examples/01-modules.py)
+- [Exercises](exercises/01-exercises.md)
 
-## Structure
-
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
-
-## Learning Goal
-
-Learn how to organize Python code into reusable modules and packages and work with external libraries.
+Practice imports in a small multi-file project. Use a project-specific virtual environment and document dependencies.
