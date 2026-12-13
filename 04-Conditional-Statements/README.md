@@ -1,27 +1,31 @@
-
 # Python Conditional Statements
 
-This section covers decision-making and conditional logic in Python.
+This section explains how to make decisions in Python programs by evaluating conditions and choosing which blocks of code to execute.
 
 ## Topics
 
-- Introduction to Conditional Statements
-- if Statement
-- if-else Statement
-- if-elif-else Statement
+- The `if` Statement
+- `if` and `else`
+- `elif` and Multiple Branches
 - Nested Conditional Statements
-- Comparison Operators in Conditions
-- Logical Operators in Conditions
-- Conditional Expressions (Ternary Operator)
-- Truthy and Falsy Values
-- Match-Case Statements
+- Combining Conditions with `and`, `or`, and `not`
+- Conditional Expressions
+- Indentation and Code Blocks
 
-## Structure
+## Study Materials
 
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
+- [Lesson notes and lesson order](notes/README.md)
+- [Examples](examples/)
+- [Exercises](exercises/)
+
+## Recommended Order
+
+1. Read the lessons in numerical order.
+2. Trace each example and predict which branch will execute.
+3. Run the examples with values that make conditions true and false.
+4. Complete the exercises independently.
+5. Review indentation carefully; it defines code blocks in Python.
 
 ## Learning Goal
 
-Learn how to control program execution using conditions and implement decision-making logic in Python.
+Write clear programs that make decisions based on input, comparisons, and logical conditions. These skills are essential before studying loops and more complex program flow.
