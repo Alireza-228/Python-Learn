@@ -1,36 +1,22 @@
 # Python Learning Resources
 
-This section contains useful resources for learning Python and improving programming skills.
+A curated starting point for official documentation and reliable learning references. Prefer primary documentation when checking language behavior or package APIs.
 
-## Official Documentation
-
-- [Python Official Documentation](https://docs.python.org/3/)
+## Core Python
 - [Python Tutorial](https://docs.python.org/3/tutorial/)
-- [NumPy Documentation](https://numpy.org/doc/)
-- [Pandas Documentation](https://pandas.pydata.org/docs/)
-- [Matplotlib Documentation](https://matplotlib.org/stable/contents.html)
-- [Scikit-learn Documentation](https://scikit-learn.org/stable/)
+- [Python Standard Library](https://docs.python.org/3/library/)
+- [Python Language Reference](https://docs.python.org/3/reference/)
 
-## Learning Platforms
+## Tools
+- [Visual Studio Code Python](https://code.visualstudio.com/docs/languages/python)
+- [Git documentation](https://git-scm.com/doc)
+- [GitHub Docs](https://docs.github.com/)
 
-- [W3Schools](https://www.w3schools.com/python/)
-- [Real Python](https://realpython.com/)
-- [Kaggle Learn](https://www.kaggle.com/learn)
+## Scientific Python
+- [NumPy](https://numpy.org/doc/stable/)
+- [Pandas](https://pandas.pydata.org/docs/)
+- [Matplotlib](https://matplotlib.org/stable/)
+- [SciPy](https://docs.scipy.org/doc/scipy/)
+- [scikit-learn](https://scikit-learn.org/stable/)
 
-## Books
-
-- Python Programming Books
-- Data Analysis with Python
-- Machine Learning with Python
-
-## Additional Resources
-
-- Useful GitHub Repositories
-- Video Tutorials
-- Online Courses
-- Programming Challenges
-- Technical Articles
-
-## Learning Goal
-
-Build a reliable collection of learning materials and references to support continuous improvement in Python programming.
+See [notes on using documentation](notes/README.md) and check current versions and compatibility before installing packages.
