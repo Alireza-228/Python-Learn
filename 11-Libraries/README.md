@@ -1,28 +1,18 @@
 # Python Libraries
 
-This section introduces important Python libraries and their practical applications.
+Explore the Python ecosystem and learn to choose, install, document, and use third-party libraries.
 
 ## Topics
+- Standard library versus third-party packages
+- Installing packages with pip
+- NumPy arrays and vectorized operations
+- Pandas DataFrames and Series
+- Matplotlib visualization
+- SciPy and scientific workflows
 
-- Introduction to Python Libraries
-- Installing Libraries with pip
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-- SciPy
-- SymPy
-- Requests
-- Working with APIs
-- Jupyter Notebook
-- Exploring Python Documentation
+## Materials
+- [Notes](notes/README.md)
+- [Example](examples/01-library-workflow.py)
+- [Exercises](exercises/01-exercises.md)
 
-## Structure
-
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
-
-## Learning Goal
-
-Learn how to use Python libraries to solve practical problems, perform calculations, analyze data, and create visualizations.
+Install packages in a virtual environment. Check official documentation and version compatibility before using a library in a project.
