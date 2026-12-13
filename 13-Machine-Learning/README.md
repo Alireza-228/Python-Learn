@@ -1,41 +1,18 @@
-# Machine Learning with Python
+# Machine Learning
 
-This section introduces machine learning concepts and their implementation using Python.
+Learn machine-learning foundations after Python, NumPy, Pandas, and basic statistics.
 
 ## Topics
+- Supervised and unsupervised learning
+- Features, targets, and datasets
+- Training, validation, and test sets
+- Regression and classification
+- Data leakage and preprocessing
+- Model evaluation and reproducibility
 
-- Introduction to Artificial Intelligence
-- Introduction to Machine Learning
-- Types of Machine Learning
-- Supervised Learning
-- Unsupervised Learning
-- Regression
-- Classification
-- Clustering
-- Training and Testing Data
-- Feature Engineering
-- Model Evaluation
-- Overfitting and Underfitting
-- Cross-Validation
-- Hyperparameter Tuning
-- Introduction to Deep Learning
-- Introduction to Neural Networks
+## Materials
+- [Notes](notes/README.md)
+- [Example](examples/01-first-regression.py)
+- [Exercises](exercises/01-exercises.md)
 
-## Main Libraries
-
-- Scikit-learn
-- TensorFlow
-- PyTorch
-- NumPy
-- Pandas
-
-## Structure
-
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
-- `projects/` - Machine learning projects
-
-## Learning Goal
-
-Learn the fundamentals of machine learning and develop the ability to build, train, evaluate, and improve predictive models using Python.
+Use synthetic or appropriately licensed datasets. Test-set performance does not guarantee reliable performance in a new mine, region, or operating condition.
