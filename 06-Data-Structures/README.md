@@ -1,28 +1,19 @@
-# Python Data Structures
+# Data Structures
 
-This section covers Python's main data structures and their applications.
+Store, organize, access, and transform collections of data.
 
 ## Topics
+1. Lists: creation, indexing, slicing, and methods
+2. Tuples and immutability
+3. Sets and set operations
+4. Dictionaries and key-value data
+5. Nested collections and copying
+6. Choosing the right collection
 
-- Introduction to Data Structures
-- Lists
-- List Methods
-- Tuples
-- Sets
-- Set Operations
-- Dictionaries
-- Dictionary Methods
-- Nested Data Structures
-- Iterating Through Data Structures
-- Mutable and Immutable Data Structures
-- Choosing the Right Data Structure
+## Study Materials
+- [Lesson notes](notes/README.md)
+- [Runnable example](examples/01-collections.py)
+- [Exercises](exercises/01-exercises.md)
 
-## Structure
-
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
-
-## Learning Goal
-
-Learn how to store, organize, access, modify, and process collections of data efficiently in Python.
+## Recommended Workflow
+Read the notes in order, type and run the example, modify the inputs, then solve the exercises without copying a solution. Mining-related values are fictional practice data, not operational standards.
