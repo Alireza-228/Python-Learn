@@ -1,35 +1,18 @@
-# Python Projects
+# Practical Python Projects
 
-This section contains practical projects developed while learning Python.
+Apply concepts from the roadmap in progressively larger, documented projects.
 
-## Project Categories
+## Project ideas
+- Command-line calculator and unit converter
+- Personal study tracker with CSV persistence
+- Sample register and descriptive-statistics report
+- CSV data-quality checker
+- Exploratory data-analysis notebook
+- Introductory ML experiment with synthetic data
 
-- Beginner Projects
-- Intermediate Projects
-- Advanced Projects
-- Automation Projects
-- Data Analysis Projects
-- Scientific Computing Projects
-- Problem-Solving Projects
+## Materials
+- [Project workflow notes](notes/README.md)
+- [Starter template](examples/01-project-template.py)
+- [Sample project brief](exercises/01-project-brief.md)
 
-## Project Structure
-
-Each project should include:
-
-- `README.md` - Project description and instructions
-- Source code
-- Required files and datasets
-- Examples of usage
-
-## Development Guidelines
-
-- Write clean and readable code.
-- Use meaningful variable and function names.
-- Document important parts of the code.
-- Handle errors properly.
-- Use Git for version control.
-- Improve projects over time.
-
-## Learning Goal
-
-Apply Python knowledge to real-world problems, build practical programming skills, and develop a professional project portfolio.
+Define requirements, plan inputs and outputs, test edge cases, document setup and usage, and explain limitations. Never upload secrets or data you do not have permission to share.
