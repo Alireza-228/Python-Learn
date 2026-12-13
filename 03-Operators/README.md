@@ -1,26 +1,32 @@
-
 # Python Operators
 
-This section covers the different types of operators in Python and how to use them.
+This section teaches how Python operators perform calculations, compare values, combine conditions, and test membership or identity.
 
 ## Topics
 
-- Introduction to Operators
 - Arithmetic Operators
-- Assignment Operators
 - Comparison Operators
-- Logical Operators
-- Bitwise Operators
+- Assignment and Augmented Assignment
+- Logical Operators and Short-Circuit Evaluation
 - Membership Operators
 - Identity Operators
 - Operator Precedence
+- Bitwise Operators (covered in a later, more advanced lesson)
 
-## Structure
+## Study Materials
 
-- `notes/` - Educational notes
-- `examples/` - Practical code examples
-- `exercises/` - Programming exercises
+- [Lesson notes and lesson order](notes/README.md)
+- [Examples](examples/)
+- [Exercises](exercises/)
+
+## Recommended Order
+
+1. Read the lessons in numerical order.
+2. Predict each code example's result before running it.
+3. Run the examples and experiment with different values.
+4. Complete the exercises independently.
+5. Make sure you can explain the difference between `=` and `==`, and between `==` and `is`.
 
 ## Learning Goal
 
-Understand how Python operators work and learn how to use them to perform calculations, comparisons, and logical operations.
+Use operators confidently to write calculations, comparisons, and logical expressions that will later form the basis of conditional statements and loops.
